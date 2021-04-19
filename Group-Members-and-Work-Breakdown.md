@@ -1,8 +1,11 @@
 # Group Members
 
 **Team Lead:** Henry Pan
+
 **Front End Lead:** Benjamin Young
+
 **Back End Lead:** Nat Kozak
+
 **Fullstack Flex:** Sou (Tommy) Lee
 
 # Work Breakdown
