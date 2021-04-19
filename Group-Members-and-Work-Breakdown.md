@@ -25,8 +25,8 @@
 * Tommy: Backend Rooms routes
 
 ## Wednesday:
-* Henry: Frontend Rooms
-* Ben: Frontend Rooms
+* Henry: Frontend Rooms and Voting Phase flow
+* Ben: Frontend Rooms and Voting Phase flow
 * Nat: Rooms validations and models
 * Tommy: Rooms validations and models
 
