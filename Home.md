@@ -4,6 +4,6 @@ Welcome to the Choosy wiki!
 
 * [Functionality and MVP](https://github.com/henry-pan/Choosy/wiki/Functionality-and-MVP)
 
-* [Technologies-and-Technical-Challenges](https://github.com/henry-pan/Choosy/wiki/Technologies-and-Technical-Challenges)
+* [Technologies and-Technical Challenges](https://github.com/henry-pan/Choosy/wiki/Technologies-and-Technical-Challenges)
 
 * [Group Members and Work Breakdown](https://github.com/henry-pan/Choosy/wiki/Group-Members-and-Work-Breakdown)
