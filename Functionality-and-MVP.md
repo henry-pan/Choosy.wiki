@@ -4,9 +4,9 @@
 A splash page that presents buttons to log in, register, or enter a room code to join a room. There will also be an "about" modal to explain what the app does, along with team members' links.
 
 ## 2. User Authentication
-User will be able to can create accounts and log in. An account is required for hosting rooms.
+User will be able to create accounts and log in. An account is required for hosting rooms.
 
-## 3. Join-able Rooms
+## 3. Joinable Rooms
 A host can create a room, and guests can join the room using a room code provided by the host.
 
 ## 4. Idea Submission CRUD
